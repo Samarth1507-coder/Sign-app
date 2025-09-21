@@ -1,0 +1,76 @@
+.placement-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px 40px;
+  background-color: #fdfdfd;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.placement-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+label {
+  font-weight: 600;
+  color: #444;
+}
+
+select,
+input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  margin: 10px 0 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+select:focus,
+input:focus {
+  border-color: #007bff;
+}
+
+button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.pdf-preview {
+  position: relative;
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  display: inline-block;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.signature-image {
+  width: 150px;
+  position: absolute;
+  z-index: 10;
+  cursor: grab;
+  border: 2px dashed #007bff;
+  border-radius: 6px;
+  background-color: #fff;
+  padding: 4px;
+}
